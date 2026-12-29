@@ -13,7 +13,7 @@ Strict JSONL datasets for agent training, sold as 1K-row subjects (also in exten
 - **Function Calling EN / JA** — structured function-calling in English and Japanese
 - **Regulatory Compliance CoT** — compliance reasoning traces
 
-Available on [Hugging Face](https://huggingface.co/springofwindslabs) and [Gumroad](https://springofwindslabs.gumroad.com).
+Available on [Hugging Face](https://huggingface.co/springofwindslabs) and [Gumroad](https://springtheofwindslabs.gumroad.com). Free trial datasets  are on our Hugging Face page  — the fastest way to see the format and quality for yourself.
 
 ## Generation 2 — NextGen (in preparation)
 
