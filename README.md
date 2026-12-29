@@ -9,12 +9,20 @@ New here? Start with the one-page overview of all three generations:
 
 Strict JSONL datasets for agent training, sold as 1K-row subjects (also in extended sizes):
 
-- **MCP Agent Trajectory** — tool-use execution traces with error-recovery arcs
-- **Function Calling EN / JA** — structured function-calling in English and Japanese
-- **Regulatory Compliance CoT** — compliance reasoning traces
+– **MCP Agent Trajectory** — tool-use execution traces with error-recovery arcs
+– **Function Calling EN / JA** — structured function-calling in English and Japanese
+– **Regulatory Compliance CoT** — compliance reasoning traces
 
-Available on [Hugging Face](https://huggingface.co/springofwindslabs) and [Gumroad](https://springofwindslabs.gumroad.com). Free trial datasets  are on our Hugging Face page  — the fastest way to see the format and quality for yourself.
+Available on [Hugging Face](https://huggingface.co/springofwindslabs) and [Gumroad](https://springofwindslabs.gumroad.com). Free trial datasets are on our Hugging Face page — the fastest way to see the format and quality for yourself.
 Questions: springofwinds-labs@muse.ai
+
+Free trials (50 rows each, on Hugging Face):
+- [MCP Agent Trajectory — trial](https://huggingface.co/datasets/springofwindslabs/mcp-agent-trajectory-benchmark)
+- [Function Calling EN — trial](https://huggingface.co/datasets/springofwindslabs/function-calling-en-trial)
+- [Function Calling JA — trial](https://huggingface.co/datasets/springofwindslabs/function-calling-ja-trial)
+- [Regulatory Compliance CoT — trial](https://huggingface.co/datasets/springofwindslabs/regulatory-compliance-cot-trial)
+
+Licensing: the terms are stated on each product's store page — the data may be used for model training and evaluation; redistribution, resale, and sublicensing are not permitted.
 
 ## Generation 2 — NextGen (in preparation)
 
