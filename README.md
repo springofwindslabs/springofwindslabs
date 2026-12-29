@@ -1,50 +1,28 @@
-# SpringOfWinds Labs
+# Spring of Winds Labs
 
-**Enterprise LLM Alignment Data** — strict JSONL synthetic datasets for training and evaluating LLM agents.
+**Textbooks for AI** — training datasets that teach AI agents how to work, organized like textbooks: by subject, in stages, with every row verified.
 
-![Schema Compliance](https://img.shields.io/badge/Schema_Compliance-100.00%25-brightgreen)
-![JSON Validity](https://img.shields.io/badge/JSON_Validity-100.00%25-brightgreen)
-![Rows Validated](https://img.shields.io/badge/Rows_Validated-28%2C922-blue)
+New here? Start with the one-page overview of all three generations:
+**[Textbooks for AI — Three Generations](https://springofwindslabs-textbooks-for-ai.static.hf.space/)** (Japanese version: [AIの教科書 三世代おまとめ](https://springofwindslabs-textbooks-for-ai.static.hf.space/ja.html))
 
-**Validation-first:** every shipped row (28,922 total) passes a deterministic schema validator —
-measured, published, and independently reproducible with a stdlib-only script.
-→ [Validation evidence](https://github.com/springofwindslabs/springofwinds-datasets/blob/main/evaluation/EVALS.md)
+## Generation 1 — on sale now
 
-## What we build
+Strict JSONL datasets for agent training, sold as 1K-row subjects (also in extended sizes):
 
-| Dataset | Focus | Format |
-|---|---|---|
-| MCP Agent Trajectory | Multi-step tool-use trajectories for MCP agents | ShareGPT-style JSONL |
-| Function Calling (EN) | English function-calling conversations | ShareGPT-style JSONL |
-| Function Calling (JA) | Japanese function-calling conversations | ShareGPT-style JSONL |
-| Regulatory Compliance CoT | Step-by-step regulatory reasoning | Structured CoT JSONL |
+- **MCP Agent Trajectory** — tool-use execution traces with error-recovery arcs
+- **Function Calling EN / JA** — structured function-calling in English and Japanese
+- **Regulatory Compliance CoT** — compliance reasoning traces
 
-## Where to get them
+Available on [Hugging Face](https://huggingface.co/springofwindslabs) and [Gumroad](https://springofwindslabs.gumroad.com).
 
-- 📂 **Schemas & free samples** → [springofwinds-datasets](https://github.com/springofwindslabs/springofwinds-datasets)
-- 🤗 **Trial versions (50 rows, free)** → [huggingface.co/springofwindslabs](https://huggingface.co/springofwindslabs)
-- 🛒 **Full versions** → [springofwindslabs.gumroad.com](https://springofwindslabs.gumroad.com)
+## Generation 2 — NextGen (in preparation)
 
-## Quality standards
+Multi-agent orchestration, intent & context (JA), Bayesian self-repair CoT, and domain POS/syntax (JA).
 
-- Strict JSONL — every line validates against a published schema
-- Consistent role/turn structure for direct use in SFT pipelines
-- Reproducible generation with documented QA checks
-- **Published validation results** — full-corpus pass rates measured on every release, with a
-  [reproduction script](https://github.com/springofwindslabs/springofwinds-datasets/blob/main/evaluation/validate_jsonl.py) anyone can run
+## Generation 3 — AOSTS (in preparation)
+
+Agent Operating System Training Suite — including **Belief**, a subject on recovering an agent's state when its picture of the world drifts from reality.
 
 ---
 
-*Static announcements only. For inquiries, see the dataset pages above.*
-
----
-
-### Enterprise Procurement
-For licensing, corporate invoicing, procurement review, or custom commercial agreements:
-✉️ springofwindslabs@gmail.com
-
-<!-- repo-doctor-tools -->
-## Tools
-
-**🩺 [repo-doctor](https://github.com/springofwindslabs/repo-doctor)** — Is your repo ready for AI coding agents?
-One-command, zero-dependency CLI scoring 7 axes (AI readiness, docs, secrets exposure, tests/CI, deps, hygiene, git history). Free & MIT; [PRO edition](https://springofwindslabs.gumroad.com/l/repodoctor?utm_source=github&utm_medium=profile&utm_campaign=repo_doctor_launch) adds HTML dashboard, CI gate & SVG badge ($19 one-time).
+AIの教科書（データセット）— AIエージェントに仕事を教えるための、科目立て・段階・検品つきの訓練データセットです。全体像は上記のおまとめ資料をご覧ください。
