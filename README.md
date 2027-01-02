@@ -4,11 +4,15 @@
 
 > [!NOTE]
 > **📘 Start here — the three-generation briefing**
-  > [Textbooks for AI — Three Generations, in One Briefing](https://springofwindslabs-textbooks-for-ai.static.hf.space/) / [AIの教科書 三世代おまとめ（日本語版）](https://springofwindslabs-textbooks-for-i.static.hf.space/ja.html)
+  > [Textbooks for AI — Three Generations, in One Briefing](https://springofwindslabs-textbooks-for-ai.static.hf.space/)
+> 
+> [AIの教科書 三世代おまとめ（日本語版）](https://springofwindslabs-textbooks-for-ai.static.hf.space/ja.html)
 
 > [!TIP]
 > **📊 Cost-performance — what this data would cost to build in-house**
->  [Cost-performance Proposal](https://springofwindslabs-textbooks-for-ai.static.hf.space/cost-en.html) / [生成データのコスパ提言（日本語版）](https://springofwindslabs-textbooks-for-ai.static.hf.space/cost-ja.html)
+>  [Cost-performance Proposal](https://springofwindslabs-textbooks-for-ai.static.hf.space/cost-en.html)
+>
+>  [生成データのコスパ提言（日本語版）](https://springofwindslabs-textbooks-for-ai.static.hf.space/cost-ja.html)
 
 ## Generation 1 — on sale now
 
