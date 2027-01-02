@@ -2,8 +2,9 @@
 
 **Textbooks for AI** — training datasets that teach AI agents how to work, organized like textbooks: by subject, in stages, with every row verified.
 
-New here? Start with the one-page overview of all three generations:
-**[Textbooks for AI — Three Generations](https://springofwindslabs-textbooks-for-ai.static.hf.space/)** (Japanese version: [AIの教科書 三世代おまとめ](https://springofwindslabs-textbooks-for-ai.static.hf.space/ja.html))
+> **📘 Start here:** [Textbooks for AI — Three Generations, in One Briefing](https://springofwindslabs-textbooks-for-ai.static.hf.space/) / [AIの教科書 三世代おまとめ（日本語版）](https://springofwindslabs-textbooks-for-ai.static.hf.space/ja.html)
+>
+> **📊 Cost-performance:** [Cost-performance Proposal](https://springofwindslabs-textbooks-for-ai.static.hf.space/cost-en.html) / [生成データのコスパ提言（日本語版）](https://springofwindslabs-textbooks-for-ai.static.hf.space/cost-ja.html)
 
 ## Generation 1 — on sale now
 
